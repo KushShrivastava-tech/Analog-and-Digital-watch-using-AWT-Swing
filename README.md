@@ -152,3 +152,6 @@ Say:
 “This project uses Java AWT and Swing to create a real-time analog and digital clock.
 Multithreading is used to update the clock every second.
 The Graphics class is used to draw clock hands and layout dynamically based on system time.”
+
+<img width="1211" height="975" alt="Screenshot 2025-12-18 235533" src="https://github.com/user-attachments/assets/bbb67517-9530-4219-ab7d-1be092c99400" />
+
